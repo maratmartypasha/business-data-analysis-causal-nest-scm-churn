@@ -1,0 +1,14 @@
+dowhy==0.14
+cdt
+causal-learn
+pebble
+pydot
+statsmodels
+numpy
+pandas
+networkx
+matplotlib
+scipy
+scikit-learn
+# Causal-Nest dipasang terpisah tanpa dependensi:
+# pip install --no-deps git+https://github.com/gfviegas/causal-nest.git
